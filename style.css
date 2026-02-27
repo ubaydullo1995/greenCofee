@@ -273,7 +273,6 @@ a {
     align-items: center;
     background-color: var(--darkGreen-color);
     border-radius: 30px;
-    box-shadow: 0 0 10px;
     max-width: 500px;
 }
 
@@ -281,23 +280,22 @@ a {
     opacity: .7;
 }
 
-.cards {
-    /* padding: 0 50px; */
-}
-
 /* Cards */
 .cards {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    position: relative;
     margin: 0 auto;
-    padding: 30px 0;
-    max-width: 1400px;
+    padding: 70px 0;
+    max-width: 1050px;
+    width: 100%;
+    background-color: var(--darkGreen-color);
+    position: relative;
+
 }
 
 .card_green {
-    font-size: 32px;
+    font-size: 22px;
     font-weight: 600;
     cursor: pointer;
     padding: 15px 50px;
@@ -311,15 +309,16 @@ a {
 }
 
 .card_green:hover {
-    transform: scale(1. 2);
-    background-color: #000;
+   transform: translateX(10px);
+    background-color: var(--wait-color);
+    color: var(--darkGreen-color);
 }
 
 .card1 {
     position: absolute;
     top: 0;
     right: 0;
-    max-width: 1300px;
+    max-width: 1000px;
     width: 100%;
     z-index: 1;
 }
@@ -328,7 +327,7 @@ a {
     position: absolute;
     top: 0;
     left: 0;
-    max-width: 900px;
+    max-width: 750px;
     width: 100%;
     z-index: 2;
 }
@@ -337,7 +336,7 @@ a {
     position: absolute;
     top: 0;
     left: 0;
-    max-width: 600px;
+    max-width: 500px;
     width: 100%;
     z-index: 3;
 }
@@ -346,9 +345,14 @@ a {
     position: absolute;
     top: 0;
     left: 0;
-    max-width: 300px;
+    max-width: 250px;
     width: 100%;
     z-index: 4;
+    transition: all .4s ease;
+}
+
+.card4:hover {
+    transform: scale(1.1);
 }
 
 
@@ -384,8 +388,12 @@ a {
     }
 
     .cards {
-    display: block;
-}
+        display: block;
+    }
+
+    .card1, .card2, .card3, .card4, .card5 {
+        display: block;
+    }
 }
 
 @media (max-width: 600px) {
@@ -423,7 +431,8 @@ a {
     }
 
     .cards {
-        display: block;
+        display: flex;
+        flex-direction: column;
     }
 
     .card1, .card2, .card3, .card4, .card5 {
@@ -466,6 +475,10 @@ a {
     }
 
     .cards {
+        display: block;
+    }
+
+     .card1, .card2, .card3, .card4, .card5 {
         display: block;
     }
 }
